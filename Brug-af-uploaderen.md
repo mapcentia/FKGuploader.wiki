@@ -20,16 +20,16 @@ Man skal angive to ting ved upload:
 1. Hvilken tabel data skal uploades til og
 2. Hvilken tegnkodning data har.
 
-Ang. #1. Så er det pt. kun t_5710_born_skole_dis, at der kan uploades til.
+Ang. #1. Så er det pt. kun `t_5710_born_skole_dis`, at der kan uploades til.
 
-Ang. #2. Hvis dataene indholder danske bogstaver (eller andre specialtegn), skal tegnkodningen angives rigtigt. Hvis det angives til UTF8 og er LATIN1 fås denne fejl:
+Ang. #2. Hvis dataene indholder danske bogstaver (eller andre specialtegn), skal tegnkodningen angives rigtigt. Hvis det angives til UTF8 men er LATIN1 fås denne fejl:
 
 > ERROR 1: COPY statement failed.
 > ERROR:  invalid byte sequence for encoding "UTF8": 0xf8
 
 Hvis omvendt, at der angives LATIN1 og dataene er kodet i UTF8 fås ingen fejl, men danske bogstaver bliver kodet forkert.
 
-Bemærk, at der er kun HVIS der er danske bogstaver i dataene, at valg af tegnkodning betyder noget.
+Valg af tegnkodning er underordnet hvis der ikke er danske bogstaver i dataene.
 
 ## Upload af filer
 Upload startes ved klik på "Start upload". En række trin sker nu på serveren:
