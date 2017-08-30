@@ -78,3 +78,43 @@ Ang. #2: Hvis et datasæt uploades med feltet `objekt_id` udfyldt sker en opdate
 >ca885820-8d81-11e7-b4e9-0242ac120015
 
 >ca8902ac-8d81-11e7-b4e9-0242ac120015
+
+## Felt aliaser i filer
+Da visse filformater har en begræsning i længden af feltoverskrifter, skal forkortene udgaver anvendes i alle formater.
+
+### t_5710_born_skole_dis
+Rækkefølgen og typen af felter er underordnet.
+
+(`datamodellens feltnavn: Forkortet feltnavn`)
+
+**Oblgatoriske felter**
+
+`cvr_kode: cvr_kode`
+
+`bruger_id: bruger_id`
+
+`oprindkode: oprindkode`
+
+`statuskode: statuskode`
+
+`off_kode: off_kode`
+
+**Valgfrie felter**
+
+`objekt_id: objekt_id`
+
+`udd_distrikt_nr: udd_d_nr`
+
+`udd_distrikt_navn: udd_d_nv`
+
+`udd_distrikt_type_kode: udd_tpkode`
+
+`starttrin_kode: strtr_kode`
+
+`sluttrin_kode: slutr_kode`
+
+`noegle: noegle`
+
+`sagsnr: sagsnr`
+
+`link: link`
