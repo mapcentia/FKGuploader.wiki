@@ -82,7 +82,7 @@ Ang. #2: Hvis et datasæt uploades med feltet `objekt_id` udfyldt sker en opdate
 >ca8902ac-8d81-11e7-b4e9-0242ac120015
 
 ## Felt aliaser i filer
-Da visse filformater har en begræsning i længden af feltoverskrifter, skal forkortene udgaver anvendes i alle formater.
+Da visse filformater har en begræsning i længden af feltoverskrifter, skal forkortede udgaver anvendes i alle formater.
 
 ### t_5710_born_skole_dis
 Rækkefølgen og typen af felter er underordnet. Der må også gerne være andre felter i datasættet.
