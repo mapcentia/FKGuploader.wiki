@@ -24,12 +24,57 @@ Ang. #1. Så er det pt. kun t_5710_born_skole_dis, at der kan uploades til.
 
 Ang. #2. Hvis dataene indholder danske bogstaver (eller andre specialtegn), skal tegnkodningen angives rigtigt. Hvis det angives til UTF8 og er LATIN1 fås denne fejl:
 
-    ERROR 1: COPY statement failed.
-    ERROR:  invalid byte sequence for encoding "UTF8": 0xf8
+> ERROR 1: COPY statement failed.
+> ERROR:  invalid byte sequence for encoding "UTF8": 0xf8
 
 Hvis omvendt, at der angives LATIN1 og dataene er kodet i UTF8 fås ingen fejl, men danske bogstaver bliver kodet forkert.
 
 Bemærk, at der er kun HVIS der er danske bogstaver i dataene, at valg af tegnkodning betyder noget.
 
-## Upload
-Upload startes ved klik på "Start upload"
+## Upload af filer
+Upload startes ved klik på "Start upload". En række trin sker nu på serveren:
+1. Data indlæses i en midlertidig tabel. Her tjekkes om dataene overhovedet kan indlæses i en tabel.
+2. Den midlertidig tabel tjekkes nu efter om alle de obligatoriske felter findes. Hvis nogle mangler fås en fejl, fx:
+
+> Obligatorisk felt 'bruger_id' mangler
+
+3. Hvis alle felter er der, overføres dataene fra den midlertidige tabel til OpenFKG datamodellen. Her sker et tjek af om dataene opflyder modellens forskellige krav. Hvis ikke fås en database genereret fejl, fx
+
+> SQLSTATE[23503]: Foreign key violation: 7 ERROR:  insert or update on table "t_5710_born_skole_dis_t" violates foreign key constraint "t_5710_born_skole_dis_d_basis_trin_starttrin_fk"
+
+> DETAIL:  Key (starttrin_kode)=(0) is not present in table "d_basis_trin".
+
+Her er det feltet `starttrin_kode`, som ikke må have talværdigen 0.
+
+Hvis dataene er valide bliver de indsat i modellen, og man får: 
+
+> Indsatte nye id'er:
+> c463e568-8d7c-11e7-ba48-0242ac120015
+> c4651e38-8d7c-11e7-ba48-0242ac120015
+
+Bemærk, at enten bliver alle data fra et filsæt indsat eller ingen.
+
+## Opdatering af FKG data
+Opdatering af allerede indsatte data kan gøres på to måder:
+1. Upload af datasæt med `objekt_id` udfyldt.
+2. Gennem WFS.
+
+Ang. #1: WFS Service: https://fkg.mapcentia.com/wfs/username@fkg/fkg/25832
+
+Servicen er testet i QGIS og MapInfo.
+
+Ang. #2: Hvis et datasæt uploades med feltet `objekt_id` udfyldt sker en opdatering af det eks. objekt. Her et eksempel på en respons:
+
+>Opdatere id'er:
+
+>ca8945fa-8d81-11e7-b4e9-0242ac120015
+
+>ca897cc8-8d81-11e7-b4e9-0242ac120015
+
+>
+
+>Indsatte nye id'er:
+
+>ca885820-8d81-11e7-b4e9-0242ac120015
+
+>ca8902ac-8d81-11e7-b4e9-0242ac120015
