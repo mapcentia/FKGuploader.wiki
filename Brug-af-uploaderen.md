@@ -1,10 +1,10 @@
-FKG uploader gar til formål at få fil-baseret data indlæst i [OpenFKG](https://github.com/OpenFKG/fkg-postgresql) databasen.
+FKG uploader har til formål at få fil-baseret data indlæst i [OpenFKG](https://github.com/OpenFKG/fkg-postgresql) databasen.
 
 Start FKG Uploader her: [fkg.mapcentia.com/apps/FKGuploader](https://fkg.mapcentia.com/apps/FKGuploader/)
 
 Log ind og start upload ved klik på "Upload filer". Der popper nu et vindue op.
 
-Der kan nu enten trække og slippes filer ind i vinduet eller også kan knappen "Tilføj filer" anvendes. Man skal angive to ting ved upload:
+Der kan nu enten trækkes og slippes filer ind i vinduet eller også kan knappen "Tilføj filer" anvendes. Man skal angive to ting ved upload:
 1. Hvilken tabel skal data uploades til og
 2. Hvilken tegnkodning har data.
 
