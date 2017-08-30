@@ -49,7 +49,9 @@ Her er det feltet `starttrin_kode`, som ikke må have talværdien 0.
 Hvis dataene er valide bliver de indsat i modellen, og man får: 
 
 > Indsatte nye id'er:
+
 > c463e568-8d7c-11e7-ba48-0242ac120015
+
 > c4651e38-8d7c-11e7-ba48-0242ac120015
 
 Bemærk, at enten bliver alle data fra et filsæt indsat eller ingen.
@@ -83,7 +85,7 @@ Ang. #2: Hvis et datasæt uploades med feltet `objekt_id` udfyldt sker en opdate
 Da visse filformater har en begræsning i længden af feltoverskrifter, skal forkortene udgaver anvendes i alle formater.
 
 ### t_5710_born_skole_dis
-Rækkefølgen og typen af felter er underordnet.
+Rækkefølgen og typen af felter er underordnet. Der må også gerne være andre felter i datasættet.
 
 (`datamodellens feltnavn: Forkortet feltnavn`)
 
