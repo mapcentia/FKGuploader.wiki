@@ -44,7 +44,7 @@ Upload startes ved klik på "Start upload". En række trin sker nu på serveren:
 
 > DETAIL:  Key (starttrin_kode)=(0) is not present in table "d_basis_trin".
 
-Her er det feltet `starttrin_kode`, som ikke må have talværdigen 0.
+Her er det feltet `starttrin_kode`, som ikke må have talværdien 0.
 
 Hvis dataene er valide bliver de indsat i modellen, og man får: 
 
