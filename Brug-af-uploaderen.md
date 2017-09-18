@@ -121,3 +121,6 @@ Rækkefølgen og typen af felter er underordnet. Der må også gerne være andre
 `sagsnr: sagsnr`
 
 `link: link`
+
+### Udstilling af data
+Alle FKG lagene kon ses her: https://fkg-kort.mapcentia.com 
