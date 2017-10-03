@@ -81,7 +81,7 @@ Ang. #2: Hvis et datasæt uploades med feltet `objekt_id` udfyldt sker en opdate
 
 >ca8902ac-8d81-11e7-b4e9-0242ac120015   
 
-BEMÆRK * BEMÆRK * BEMÆRK 
+BEMÆRK * BEMÆRK * BEMÆRK  
 Hvis en uploaded fil har `objekt_id` udfyldt, men id'erne ikke findes i databasen, får man alligevel at vide, at id'erne er opdaterede. Vi arbejder på at give et resultat som viser hvilke features, som reelt er opdaterede. 
 
 ## Felt aliaser i filer
