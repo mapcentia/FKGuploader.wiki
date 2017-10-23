@@ -57,7 +57,7 @@ Hvis dataene er valide bliver de indsat i modellen, og man får:
 Bemærk, at enten bliver alle data fra et filsæt indsat eller ingen.
 
 VIGTIGT * VIGTIGT * VIGTIGT  
-Søg for at objekt_id feltet tomt. Ellers vil systemet forsøge at opdatere i stedet for at insætte.   
+Søg for at `objekt_id` feltet tomt. Ellers vil systemet forsøge at opdatere i stedet for at insætte.   
 
 ## Opdatering af FKG data
 Opdatering af allerede indsatte data kan gøres på to måder:
