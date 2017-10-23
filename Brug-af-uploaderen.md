@@ -56,6 +56,9 @@ Hvis dataene er valide bliver de indsat i modellen, og man får:
 
 Bemærk, at enten bliver alle data fra et filsæt indsat eller ingen.
 
+* VIGTIGT * VIGTIGT * VIGTIGT *  
+Søg for at objekt_id feltet tomt. Ellers vil systemet forsøge at opdatere i stedet for at insætte.   
+
 ## Opdatering af FKG data
 Opdatering af allerede indsatte data kan gøres på to måder:
 1. Upload af datasæt med `objekt_id` udfyldt.
@@ -81,7 +84,7 @@ Ang. #2: Hvis et datasæt uploades med feltet `objekt_id` udfyldt sker en opdate
 
 >ca8902ac-8d81-11e7-b4e9-0242ac120015   
 
-BEMÆRK * BEMÆRK * BEMÆRK  
+* VIGTIGT * VIGTIGT * VIGTIGT * 
 Hvis en uploaded fil har `objekt_id` udfyldt, men id'erne ikke findes i databasen, får man alligevel at vide, at id'erne er opdaterede. Vi arbejder på at give et resultat som viser hvilke features, som reelt er opdaterede. 
 
 ## Felt aliaser i filer
