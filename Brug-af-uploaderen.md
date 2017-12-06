@@ -131,6 +131,6 @@ Rækkefølgen og typen af felter er underordnet. Der må også gerne være andre
 ### Udstilling af data
 Alle FKG lagene kon ses her: https://fkg-kort.mapcentia.com  
 
-### Test data
+### Testdata
 Du kan hente et eksempel dataset i Shape format her: 
 https://github.com/mapcentia/FKGuploader/tree/master/data
