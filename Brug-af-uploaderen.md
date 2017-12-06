@@ -129,4 +129,8 @@ Rækkefølgen og typen af felter er underordnet. Der må også gerne være andre
 `link: link`
 
 ### Udstilling af data
-Alle FKG lagene kon ses her: https://fkg-kort.mapcentia.com 
+Alle FKG lagene kon ses her: https://fkg-kort.mapcentia.com  
+
+### Test data
+Du kan hente et eksempel dataset i Shape format her: 
+https://github.com/mapcentia/FKGuploader/tree/master/data
