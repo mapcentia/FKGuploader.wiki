@@ -64,9 +64,9 @@ Opdatering af allerede indsatte data kan gøres på to måder:
 1. Gennem WFS vha. MapInfo eller QGIS.  
 2. Upload af datasæt med `objekt_id` udfyldt.   
 
-Ang. #1: WFS Service URL'en: https://fkg.mapcentia.com/wfs/**username**@fkg/fkg/25832   
+Ang. #1: WFS Service URL'en: https://fkg.mapcentia.com/wfs/username@fkg/fkg/25832   
 
-Udskift **username** med dit brugernavn (fx "kom851"). Når du gemmer en ændring (i MapInfo el. QGIS)  vil du blive bedt om at taste brugernavn og kodeord. Her skal du bruge "**username**@fkg" som brugernavn og dit udleverede kodeord.   
+Udskift **username** med dit brugernavn (fx "kom851@fkg"). Når du gemmer en ændring (i MapInfo el. QGIS)  vil du blive bedt om at taste brugernavn og kodeord. Her skal du bruge "**username**@fkg" som brugernavn og dit udleverede kodeord.   
 
 Servicen er testet i QGIS og MapInfo.
 
