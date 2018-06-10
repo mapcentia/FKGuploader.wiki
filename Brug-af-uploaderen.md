@@ -90,17 +90,29 @@ VIGTIGT * VIGTIGT * VIGTIGT *
 Hvis en uploaded fil har `objekt_id` udfyldt, men id'erne ikke findes i databasen, får man alligevel at vide, at id'erne er opdaterede. Vi arbejder på at give et resultat som viser hvilke features, som reelt er opdaterede. 
 
 ## Felt aliaser i filer
-Da visse filformater har en begræsning i længden af feltoverskrifter, skal forkortede udgaver anvendes i alle formater.
+Da visse filformater har en begræsning i længden af feltoverskrifter, KAN forkortede udgaver anvendes i alle formater.
 
 Rækkefølgen og typen af felter er underordnet. Der må også gerne være andre felter i datasættet.
 
-(`datamodellens feltnavn: Forkortet feltnavn`)
+`"t_5710_born_skole_dis" => [
+                "objekt_id" => ["objekt_id", false, "uuid"],
+                "cvr_kode" => ["cvr_kode", true, "int"],
+                "bruger_id" => ["bruger_id", true, "varchar"],
+                "oprindkode" => ["oprindkode", true, "int"],
+                "statuskode" => ["statuskode", true, "int"],
+                "off_kode" => ["off_kode", true, "int"],
 
-### t_5710_born_skole_dis
-
-**Oblgatoriske felter**
-
-`cvr_kode: cvr_kode`
+                "udd_distrikt_nr" => ["udd_d_nr", false, "int"],
+                "udd_distrikt_navn" => ["udd_d_nv", false, "varchar"],
+                "udd_distrikt_type_kode" => ["udd_tpkode", false, "int"],
+                "starttrin_kode" => ["strtr_kode", false, "int"],
+                "sluttrin_kode" => ["slutr_kode", false, "int"],
+                
+                "noegle" => ["noegle", false, "varchar"],
+                "sagsnr" => ["sagsnr", false, "varchar"],
+                "link" => ["link", false, "varchar"],
+                "geometri" => ["the_geom", true, "geometry"],
+            ]`
 
 `bruger_id: bruger_id`
 
