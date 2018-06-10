@@ -92,55 +92,44 @@ Hvis en uploaded fil har `objekt_id` udfyldt, men id'erne ikke findes i database
 ## Felt aliaser i filer
 Da visse filformater har en begræsning i længden af feltoverskrifter, KAN forkortede udgaver anvendes i alle formater.
 
-Rækkefølgen og typen af felter er underordnet. Der må også gerne være andre felter i datasættet.
+Rækkefølgen og typen af felter er underordnet. Der må også gerne være andre felter i datasættet.   
 
-`"t_5710_born_skole_dis" => [
-                "objekt_id" => ["objekt_id", false, "uuid"],
-                "cvr_kode" => ["cvr_kode", true, "int"],
-                "bruger_id" => ["bruger_id", true, "varchar"],
-                "oprindkode" => ["oprindkode", true, "int"],
-                "statuskode" => ["statuskode", true, "int"],
-                "off_kode" => ["off_kode", true, "int"],
+Nedenfor ses hvilke felter, der kan forkortes.
 
-                "udd_distrikt_nr" => ["udd_d_nr", false, "int"],
-                "udd_distrikt_navn" => ["udd_d_nv", false, "varchar"],
-                "udd_distrikt_type_kode" => ["udd_tpkode", false, "int"],
-                "starttrin_kode" => ["strtr_kode", false, "int"],
-                "sluttrin_kode" => ["slutr_kode", false, "int"],
-                
-                "noegle" => ["noegle", false, "varchar"],
-                "sagsnr" => ["sagsnr", false, "varchar"],
-                "link" => ["link", false, "varchar"],
-                "geometri" => ["the_geom", true, "geometry"],
-            ]`
+   
+### t_5710_born_skole_dis
 
-`bruger_id: bruger_id`
+`"udd_distrikt_nr" => "udd_d_nr"    `
+    
+`"udd_distrikt_navn" => "udd_d_nv"    `
+    
+`"udd_distrikt_type_kode" => "udd_tpkode"    `
+    
+`"starttrin_kode" => "strtr_kode"    `
+    
+`"sluttrin_kode" => "slutr_kode"    `
+    
+### t_5711_and_dis
+`"an_distrikt_nr" => "an_dis_nr"    `
+    
+`"an_distrikt_navn" => "an_dis_na"    `
+    
+`"an_distrikt_type_kode" => "an_dis_ty_k"    `
 
-`oprindkode: oprindkode`
-
-`statuskode: statuskode`
-
-`off_kode: off_kode`
-
-**Valgfrie felter**
-
-`objekt_id: objekt_id`
-
-`udd_distrikt_nr: udd_d_nr`
-
-`udd_distrikt_navn: udd_d_nv`
-
-`udd_distrikt_type_kode: udd_tpkode`
-
-`starttrin_kode: strtr_kode`
-
-`sluttrin_kode: slutr_kode`
-
-`noegle: noegle`
-
-`sagsnr: sagsnr`
-
-`link: link`
+### t_5712_plej_aeldr_dis
+`"plej_distrikt_nr" => "pl_dis_nr"    `
+    
+`"plej_distrikt_navn" => "pl_dis_na"    `
+    
+`"plej_distrikt_type_kode" => "pl_dis_ty_k"   `   
+    
+### t_5713_prog_stat_dis
+`"prog_distrikt_nr" => "pro_dis_nr"    `
+    
+`"prog_distrikt_navn" => "pro_dis_na"    `
+    
+`"prog_distrikt_type_kode" => "pro_di_ty_k"    `
+    
 
 ### Udstilling af data
 Alle FKG lagene kon ses her: https://fkg-kort.mapcentia.com  
