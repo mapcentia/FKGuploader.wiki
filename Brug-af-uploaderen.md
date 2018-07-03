@@ -134,6 +134,30 @@ Nedenfor ses hvilke felter, der kan forkortes.
 ### Udstilling af data
 Alle FKG lagene kon ses her: https://fkg-kort.mapcentia.com  
 
+### Services
+Data kan hentes via to forskellige services:   
+1. WFS   
+2. SQL  
+   
+#### 1. WFS
+Servicen endpoint findes her:   
+https://fkg.mapcentia.com/ows/fkg/fkg    
+
+Eksempel på et GetFeature kald med filter på kommunekode:
+
+`https://fkg.mapcentia.com/ows/fkg/fkg?VERSION=2.0.0&SERVICE=wfs&REQUEST=GetFeature&TYPENAME=fkg.t_5710_born_skole_dis&SRSNAME=EPSG:25832&FILTER=<Filter><PropertyIsEqualTo><PropertyName>kommunekode</PropertyName><Literal>751</Literal></PropertyIsEqualTo></Filter>`    
+
+#### 2. SQL   
+Service endpoint:   
+https://fkg.mapcentia.com/api/v2/sql/fkg
+
+Eksempel på et SELECT kald med WHERE på kommunekode:
+
+`https://fkg.mapcentia.com/api/v2/sql/fkg?srs=25832&q=SELECT * FROM fkg.t_5710_born_skole_dis WHERE kommunekode=751`   
+
+Læs mere om muligheder i SQL API'et her: [http://mapcentia.screenstepslive.com/s/da/m/24713/l/852354-sql](http://mapcentia.screenstepslive.com/s/da/m/24713/l/852354-sql)   
+
+
 ### Testdata
 Du kan hente et eksempel dataset i Shape format her: 
 https://github.com/mapcentia/FKGuploader/tree/master/data
