@@ -10,9 +10,7 @@ Log ind og start upload ved klik på "Upload filer". Der popper nu et vindue op.
 
 Der kan nu enten trækkes og slippes filer ind i vinduet eller også kan knappen "Tilføj filer" anvendes.
 
-Følgende formater er understøttet: Shape, MapInfo, GeoJSON*, GML**, Mif/Mid og FileGDB.
-* Skal have fil-extension .geojson   
-** Skal have fil-extension .gml   
+Følgende formater er understøttet: Shape, MapInfo, GeoJSON (skal have fil-extension .geojson), GML (skal have fil-extension .gml), Mif/Mid og FileGDB.    
 
 Ved Shape og MapInfo skal alle filsættets dele tilføjes. Dvs. .shp, .dbf og .shx ved Shape og .tab, .dat, .id og .map ved MapInfo
 
