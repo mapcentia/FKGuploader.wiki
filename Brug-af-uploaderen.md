@@ -10,7 +10,9 @@ Log ind og start upload ved klik på "Upload filer". Der popper nu et vindue op.
 
 Der kan nu enten trækkes og slippes filer ind i vinduet eller også kan knappen "Tilføj filer" anvendes.
 
-Følgende formater er understøttet: Shape, MapInfo, GeoJSON, GML, Mif/Mid og FileGDB. 
+Følgende formater er understøttet: Shape, MapInfo, GeoJSON*, GML**, Mif/Mid og FileGDB.
+* Skal have fil-extension .geojson   
+** Skal have fil-extension .gml   
 
 Ved Shape og MapInfo skal alle filsættets dele tilføjes. Dvs. .shp, .dbf og .shx ved Shape og .tab, .dat, .id og .map ved MapInfo
 
@@ -64,13 +66,13 @@ Opdatering af allerede indsatte data kan gøres på to måder:
 1. Gennem WFS vha. MapInfo eller QGIS.  
 2. Upload af datasæt med `objekt_id` udfyldt.   
 
-Ang. #1: WFS Service URL'en: https://fkg.mapcentia.com/wfs/username@fkg/fkg/25832   
+Ang. **#1**: WFS Service URL'en: https://fkg.mapcentia.com/wfs/username@fkg/fkg/25832   
 
 Udskift **username** med dit brugernavn (fx "kom851@fkg"). Når du gemmer en ændring (i MapInfo el. QGIS)  vil du blive bedt om at taste brugernavn og kodeord. Her skal du bruge "**username**@fkg" som brugernavn og dit udleverede kodeord.   
 
 Servicen er testet i QGIS og MapInfo.
 
-Ang. #2: Hvis et datasæt uploades med feltet `objekt_id` udfyldt sker en opdatering af det eks. objekt. Her et eksempel på en respons:
+Ang. **#2**: Hvis et datasæt uploades med feltet `objekt_id` udfyldt sker en opdatering af det eks. objekt. Her et eksempel på en respons:
 
 >Opdatere id'er:
 
@@ -88,6 +90,9 @@ Ang. #2: Hvis et datasæt uploades med feltet `objekt_id` udfyldt sker en opdate
 
 VIGTIGT * VIGTIGT * VIGTIGT *  
 Hvis en uploaded fil har `objekt_id` udfyldt, men id'erne ikke findes i databasen, får man alligevel at vide, at id'erne er opdaterede. Vi arbejder på at give et resultat som viser hvilke features, som reelt er opdaterede. 
+
+### Hvis man ikke kan benytte WFS-T og skal slette objekter?
+Den nuværende løsning forudsætter, at data vedligeholdes ved brug af WFS-T, herunder sletning af data. Hvis det af hensyn til arbejdsgange i kommunen ikke er muligt i den konkrete situation at benytte denne arbejdsgang, kan data slettes ved direkte kontakt til MapCentia. Så ved ved ændringer, der kræver sletning, skal man sende en mail til Martin Høgh (mh@mapcentia.com) med identifikation af de objekter, som skal slettes.   
 
 ## Felt aliaser i filer
 Da visse filformater har en begræsning i længden af feltoverskrifter, KAN forkortede udgaver anvendes i alle formater.
