@@ -158,7 +158,7 @@ Eksempel på et SELECT kald med WHERE på kommunekode:
 
 `https://fkg.mapcentia.com/api/v2/sql/fkg?srs=25832&q=SELECT * FROM fkg.t_5710_born_skole_dis WHERE kommunekode=751`   
 
-Læs mere om muligheder i SQL API'et her: [http://mapcentia.screenstepslive.com/s/da/m/24713/l/852354-sql](http://mapcentia.screenstepslive.com/s/da/m/24713/l/852354-sql)   
+Læs mere om muligheder i SQL API'et her: [http://mapcentia.screenstepslive.com/s/da/m/24713/l/852354-sql](http://mapcentia.screenstepslive.com/s/da/m/24713/l/936374-sql)   
 
 
 ### Testdata
