@@ -135,7 +135,7 @@ Nedenfor ses hvilke felter, der kan forkortes.
     
 
 ### Udstilling af data
-Alle FKG lagene kon ses her: https://fkg-kort.mapcentia.com  
+Alle FKG lagene kon ses her: http://fkg-kort.mapcentia.com/app/fkg/?config=/api/v2/configuration/fkg/configuration_fkg_udgivet_5f465f5d3181f687353260.json
 
 ### Services
 Data kan hentes via to forskellige services:   
